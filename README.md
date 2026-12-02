@@ -5,7 +5,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header"/>
 
 <h3 align="center">
-Software Engineering Student | Front-End Developer | Future Full-Stack Engineer
+Software Engineering Student | Full-Stack Engineer
 </h3>
 
 <p align="center">
