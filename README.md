@@ -1,98 +1,87 @@
-
 <div align="center">
 
-# YEABSIRA TESFAYE
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F19,50:172554,100:0F172A&height=190&section=header&text=YEABSIRA%20TESFAYE&fontSize=42&fontColor=E5E7EB&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%E2%80%A2%20FULL-STACK%20DEVELOPER&descSize=14&descAlignY=60&animation=fadeIn" />
 
-### SOFTWARE ENGINEERING STUDENT · FULL-STACK DEVELOPER
+### I BUILD BEYOND THE INTERFACE.
 
-**I BUILD BEYOND THE INTERFACE.**
+Building practical software, exploring how systems work, and turning ideas into useful products.
 
-Turning ideas into working software, exploring how systems work,
-and building things that solve real problems.
-
-<br/>
-
-<a href="https://github.com/yeabsira-tesfaye23">
-  <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
-</a>
-<a href="mailto:yeabnegn11@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://t.me/Yeabnael">
-  <img src="https://img.shields.io/badge/Telegram-Connect-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
-</a>
+<p>
+  <a href="https://github.com/yeabsira-tesfaye23"><img src="https://img.shields.io/badge/GitHub-Profile-111827?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="mailto:yeabnegn11@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-111827?style=for-the-badge&logo=gmail&logoColor=EA4335" /></a>
+  <a href="https://t.me/Yeabnael"><img src="https://img.shields.io/badge/Telegram-Connect-111827?style=for-the-badge&logo=telegram&logoColor=26A5E4" /></a>
+</p>
 
 </div>
 
 ---
 
-## 01 / ABOUT
+## ◈ 01 — ABOUT
 
-I'm a third-year Software Engineering student at **Haramaya University**, Ethiopia.
+I'm a third-year **Software Engineering student at Haramaya University**, Ethiopia.
 
-I enjoy understanding software beyond what users see — exploring the frontend, backend, databases, and the logic connecting everything.
+I enjoy understanding software beyond what users see — from the interface people interact with to the backend logic and data that make an application work.
 
-Currently focused on becoming a stronger full-stack developer through practical projects, experimentation, and continuous learning.
-
-- Building web applications.
-- Exploring backend development with Python and Django.
-- Working with Java, JavaScript, and database technologies.
-- Learning through real projects and problem-solving.
+- Building web applications and practical software projects.
+- Exploring backend development with **Python and Django**.
+- Working with **Java, JavaScript, and databases**.
+- Learning by building, testing, and improving real projects.
 
 ---
 
-## 02 / TECHNOLOGIES
+## ◈ 02 — TECH STACK
 
-**Frontend**
+<div align="center">
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js" />
-</p>
+**FRONTEND**
 
-**Backend & Programming**
+<img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" />
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,django,java,php,dart" />
-</p>
+**BACKEND & PROGRAMMING**
 
-**Databases & Tools**
+<img src="https://skillicons.dev/icons?i=python,django,java,php,nodejs,dart&theme=dark" />
 
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode,figma" />
+**DATABASES & TOOLS**
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode,figma&theme=dark" />
+
+</div>
+
+---
+
+## ◈ 03 — FEATURED PROJECTS
+
+A selection of projects that reflect what I've been learning and building.
+
+| PROJECT | WHAT IT IS |
+|:--|:--|
+| [SafeZone](https://github.com/yeabsira-tesfaye23/safezone) | A safety-focused platform built around alerts, location features, and incident reporting. |
+| [AddisMarket](https://github.com/yeabsira-tesfaye23/Car) | A marketplace concept bringing product shopping and vehicle listings together. |
+| [Student Management System](https://github.com/yeabsira-tesfaye23/student-management-system) | An application for organizing and managing student information. |
+| [Harar Medium Clinic](https://github.com/yeabsira-tesfaye23/Medical-website) | A clinic website presenting services and appointment information. |
+| [Grade 11 Biology Guide](https://github.com/yeabsira-tesfaye23/Study-guide) | An interactive study guide for Grade 11 Biology topics. |
+| [CNS Drugs Study](https://github.com/yeabsira-tesfaye23/Pharmaceutical-Aid) | An educational resource for studying central nervous system drugs. |
+
+<p align="center">
+  <a href="https://github.com/yeabsira-tesfaye23?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-View_Projects-1D4ED8?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
 ---
 
-## 03 / SELECTED WORK
+## ◈ 04 — CURRENTLY FOCUSED ON
 
-A few projects from my development journey.
-
-| Project | Description |
-|---|---|
-| SafeZone | A safety-focused software project. |
-| Student Management System | An application for managing student information. |
-| SpendWise | A personal expense-tracking application built with Django. |
-
-Explore my repositories for more projects and experiments:
-
-**[→ Browse all repositories](https://github.com/yeabsira-tesfaye23?tab=repositories)**
-
----
-
-## 04 / CURRENT FOCUS
-
-- Deepening my Python and Django knowledge.
-- Improving backend architecture and database skills.
+- Strengthening Python and Django for backend development.
+- Improving database design and backend architecture.
 - Building complete applications from frontend to backend.
-- Strengthening my software engineering fundamentals.
+- Developing stronger software engineering fundamentals.
 
 ---
 
-## 05 / BEYOND THE CODE
+## ◈ 05 — MY APPROACH
 
-I believe becoming a good developer is not just about knowing languages.
+I believe good software starts with understanding the problem.
 
-It's about understanding problems, asking better questions, writing maintainable code, and continuously improving.
+I'm interested in writing code that is useful, understandable, and maintainable — not just making something that looks good on the surface.
 
 **Still learning. Still building.**
 
@@ -100,9 +89,10 @@ It's about understanding problems, asking better questions, writing maintainable
 
 <div align="center">
 
-### YEABSIRA TESFAYE
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:172554,100:0B0F19&height=100&section=footer" />
 
-`HARAMAYA UNIVERSITY` · `ETHIOPIA`
+**YEABSIRA TESFAYE**  
+HARAMAYA UNIVERSITY · ETHIOPIA
 
 [GitHub](https://github.com/yeabsira-tesfaye23) · [Telegram](https://t.me/Yeabnael)
 
