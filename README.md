@@ -1,34 +1,28 @@
+
 <div align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Hi,+I'm+Yeabsira+Tesfaye+👋;Software+Engineering+Student;Web+Developer;Learning+%26+Building+Everyday" />
+
+# YEABSIRA TESFAYE
+
+### `Software Engineering Student` · `Full-Stack Developer`
+
+**I build beyond the interface.**
+
+I enjoy turning ideas into working software — from designing the experience people see to building the logic that powers it.
+
+[GitHub](https://github.com/yeabsira-tesfaye23) · [Email](mailto:yeabnegn11@gmail.com) · [Telegram](https://t.me/Yeabnael)
+
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header"/>
-
-<h3 align="center">
-Software Engineering Student | Full-Stack Engineer
-</h3>
-
-<p align="center">
-I build clean, responsive, and modern web applications while continuously learning new technologies.
-</p>
-
-<p align="center">
-  <a href="https://github.com/yeabsira-tesfaye23">
-    <img src="https://komarev.com/ghpvc/?username=yeabsira-tesfaye23&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
-  </a>
-</p>
-
 ---
 
-##  About Me
-- 🎓 Second-Year Software Engineering Student
-- 🌍 Based in Ethiopia
-- 💻 Passionate about Front-End Development
-- 🌱 Currently learning Flutter, Java, and JavaScript
-- 🎯 Goal: Build professional software and modern websites
-- ⚡ I enjoy solving real-world problems through code
+## 01 / THE DEVELOPER
 
----
+-  Third-year Software Engineering student at Haramaya University.
+-  Interested in full-stack development and backend engineering.
+-  Working with Java, JavaScript, Python and web technologies.
+-  Currently strengthening my Python and Django skills.
+-  I learn by building, experimenting and solving problems.
+
 
 ## 🛠️ Tech Stack
 
